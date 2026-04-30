@@ -1,0 +1,22 @@
+{
+  "name": "aplicativo_web",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/natdonangelo/barber-sistema.git"
+  },
+  "author": "Natalia",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/natdonangelo/barber-sistema/issues"
+  },
+  "homepage": "https://github.com/natdonangelo/barber-sistema#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
